@@ -136,3 +136,49 @@ npm install animejs
 import { animate, stagger } from "animejs";
 ```
 
+## 3 React框架
+
+### 3.1 概念
+
+功能
+
+![image-20261230145803780](README.assets/image-20261230145803780.png)
+
+本质就是几个npm包
+
+### 3.2 安装
+
+安装react和react-dom
+
+```
+npm install react react-dom
+```
+
+![image-20261230150241874](README.assets/image-20261230150241874.png)
+
+安装翻译插件
+
+![image-20261230150330668](README.assets/image-20261230150330668.png)
+
+```
+npm install -D @vitejs/plugin-react
+```
+
+![image-20261230150427264](README.assets/image-20261230150427264.png)
+
+把插件在项目中安上
+
+创建vite.config.js文件，内容如下
+
+```js
+import { defineConfig } from "vite";
+
+import react from "@vitejs/plugin-react";
+
+export default defineConfig({
+
+ plugins: [react()],
+
+});
+```
+
