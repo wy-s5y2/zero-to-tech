@@ -4,13 +4,13 @@
 
 校验语法
 
-```
+```cmd
 sudo nginx -t
 ```
 
 让配置生效
 
-```
+```cmd
 sudo systemctl reload nginx
 ```
 
@@ -22,7 +22,7 @@ sudo systemctl reload nginx
 
 检查是否安装完成
 
-```
+```cmd
 node -v
 npm -v
 ```
@@ -35,7 +35,7 @@ npm类似pip3、apt等安装工具
 
 在项目文件夹下初始化
 
-```
+```cmd
 npm init -y
 ```
 
@@ -45,7 +45,7 @@ npm init -y
 
 ### 2.3 安装vite
 
-```
+```cmd
 npm install -D vite
 ```
 
@@ -55,13 +55,13 @@ npm install -D vite
 
 使用vite查看模块化的项目
 
-```
+```cmd
 .\node_modules\.bin\vite
 ```
 
 使用vite对项目进行构建，需要在主文件夹下输入
 
-```
+```cmd
 .\node_modules\.bin\vite build
 ```
 
@@ -69,7 +69,7 @@ npm install -D vite
 
 可以对构建后的项目进行预览
 
-```
+```cmd
 .\node_modules\.bin\vite preview
 ```
 
@@ -89,7 +89,7 @@ npm install -D vite
 
 下面的命令就等价了，同时还可以给其他的命令登记别名
 
-```
+```cmd
 npm run dev       # = ./node_modules/.bin/vite
 npm run build     # = ./node_modules/.bin/vite build
 npm run preview   # = ./node_modules/.bin/vite preview
@@ -98,3 +98,41 @@ npm run preview   # = ./node_modules/.bin/vite preview
 ### 2.6 添加git忽略项
 
 可以重新生成的文件要添加到gitignore里，比如node_modules和dist
+
+修改.gitignore内容
+
+```
+local_file.txt
+dist
+node_modules
+```
+
+### 2.7 安装animejs
+
+```cmd
+npm install animejs
+```
+
+查看package.json中添加了一项
+
+![image-20261230144238275](README.assets/image-20261230144238275.png)
+
+其中
+
+```json
+{
+  "devDependencies": {    // ← 工具：只在"开发 / 构建时"帮忙的
+    "vite": "^7.0.0"
+  }
+  "dependencies": {       // ← 库：网站"运行时"真正要用的
+    "animejs": "^4.4.1"
+  },
+}
+```
+
+把js里从CDN网址里的格式改为animejs库
+
+```js
+import { animate, stagger } from "animejs";
+```
+
