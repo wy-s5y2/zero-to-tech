@@ -182,3 +182,10 @@ export default defineConfig({
 });
 ```
 
+### 3.3 新建React项目 
+
+```
+npm create vite
+```
+
+## 4 数据驱动界面
