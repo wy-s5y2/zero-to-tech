@@ -1,7 +1,7 @@
 {
-  "name": "zero-to-tech-4-1",
+  "name": "zero-to-tech",
   "version": "1.0.0",
-  "description": "零到全栈 · 模块 4.1：现代前端第一步——模块化",
+  "description": "零到全栈",
   "type": "module",
   "scripts": {
     "dev": "vite",
