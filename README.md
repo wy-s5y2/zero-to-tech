@@ -189,3 +189,51 @@ npm create vite
 ```
 
 ## 4 数据驱动界面
+
+### 4.1 
+
+### 4.2 服务器部署
+
+先安装依赖，再构建产物
+
+![image-20261231191058737](README.assets/image-20261231191058737.png)
+
+再服务器上安装node.js
+
+```cmd
+# 下载并安装 nvm：
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
+
+# 代替重启 shell
+\. "$HOME/.nvm/nvm.sh"
+
+# 下载并安装 Node.js：
+nvm install 26
+
+# 验证 Node.js 版本：
+node -v 
+# Should print "v26.15.1".
+
+# 验证 npm 版本：
+npm -v 
+# Should print "11.21.3".
+```
+
+从github上拉取项目
+
+```
+git pull
+```
+
+安装npm
+
+```
+npm install
+```
+
+重新进行构建
+
+```
+npm run build
+```
+
