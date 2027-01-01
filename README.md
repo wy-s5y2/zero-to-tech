@@ -252,3 +252,45 @@ npm run build
 Next的功能
 
 ![image-20270101221049145](README.assets/image-20270101221049145.png)
+
+### 5.2 将vite项目改为next.js项目
+
+
+
+
+
+### 5.3 服务器部署
+
+两种方法
+
+![image-20270101225321585](README.assets/image-20270101225321585.png)
+
+特点
+
+![image-20270101225553722](README.assets/image-20270101225553722.png)
+
+区别
+
+![image-20270101225653913](README.assets/image-20270101225653913.png)
+
+将next.config.mjs里面添加上如下内容
+
+```
+const nextConfig = {
+
+  output: 'export',
+
+};
+```
+
+然后重新构建
+
+```cmd
+npm run build
+```
+
+生成了out目录
+
+![image-20270101225921299](README.assets/image-20270101225921299.png)
+
+把out添加到.gitignore里面，然后提交到github上
