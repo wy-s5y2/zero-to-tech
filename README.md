@@ -237,3 +237,18 @@ npm install
 npm run build
 ```
 
+### 4.3 功能回顾
+
+![image-20261231194226413](README.assets/image-20261231194226413.png)
+
+## 5 使用Next.js
+
+### 5.1 问题
+
+上面的项目有三个问题
+
+![image-20270101220913292](README.assets/image-20270101220913292.png)
+
+Next的功能
+
+![image-20270101221049145](README.assets/image-20270101221049145.png)
